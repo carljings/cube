@@ -1,0 +1,188 @@
+{
+ "generatedAt": "2026-10-27T04:20:39.259Z",
+ "tool": "tools/verify-library.mjs（cubing.js KPuzzle 独立复算）",
+ "backgroundsPerCase": 40,
+ "librarySha256": "e3963d2f4779fc3b5aafbff7354b963df395a26a2330f760ab0b412da07f8115",
+ "referenceSha256": "f71d44d2a628761e7808d88b33c3a8034340e5e0a11b9cc24e0995e2716f7a87",
+ "sets": {
+  "F2L": {
+   "cases": 41,
+   "statesChecked": 1681,
+   "setupMatchesReference": 41,
+   "goalOk": 41,
+   "classes": 41,
+   "refBijection": true,
+   "pageCoversAll": true
+  },
+  "OLL": {
+   "cases": 57,
+   "statesChecked": 16473,
+   "setupMatchesReference": 57,
+   "goalOk": 57,
+   "classes": 57,
+   "refBijection": true,
+   "pageCoversAll": true
+  },
+  "PLL": {
+   "cases": 21,
+   "statesChecked": 21,
+   "setupMatchesReference": 21,
+   "goalOk": 21,
+   "classes": 21,
+   "refBijection": true,
+   "pageCoversAll": true
+  },
+  "CMLL": {
+   "cases": 42,
+   "statesChecked": 1722,
+   "setupMatchesReference": 42,
+   "goalOk": 42,
+   "classes": 42,
+   "refBijection": true,
+   "pageCoversAll": true
+  }
+ },
+ "lbl": [
+  {
+   "id": "corner-1",
+   "alg": "R U R' U'",
+   "reps": 1,
+   "states": 41,
+   "ok": true
+  },
+  {
+   "id": "corner-3",
+   "alg": "R U R' U'",
+   "reps": 3,
+   "states": 41,
+   "ok": true
+  },
+  {
+   "id": "corner-5",
+   "alg": "R U R' U'",
+   "reps": 5,
+   "states": 41,
+   "ok": true
+  },
+  {
+   "id": "edge-right",
+   "alg": "U R U' R' U' F' U F",
+   "reps": 1,
+   "states": 41,
+   "ok": true
+  },
+  {
+   "id": "edge-left",
+   "alg": "U' L' U L U F U' F'",
+   "reps": 1,
+   "states": 41,
+   "ok": true
+  },
+  {
+   "id": "yellow-cross",
+   "alg": "F R U R' U' F'",
+   "reps": 1,
+   "states": 41,
+   "ok": true
+  },
+  {
+   "id": "sune",
+   "alg": "R U R' U R U2 R'",
+   "reps": 1,
+   "states": 41,
+   "ok": true
+  },
+  {
+   "id": "corner-cycle",
+   "alg": "x R' U R' D2 R U' R' D2 R2 x'",
+   "reps": 1,
+   "states": 41,
+   "ok": true
+  },
+  {
+   "id": "edge-cycle-a",
+   "alg": "R U' R U R U R U' R' U' R2",
+   "reps": 1,
+   "states": 1,
+   "ok": true
+  },
+  {
+   "id": "edge-cycle-b",
+   "alg": "R2 U R U R' U' R' U' R' U R'",
+   "reps": 1,
+   "states": 1,
+   "ok": true
+  }
+ ],
+ "lse": [
+  {
+   "id": "lse-2",
+   "badEdges": 2,
+   "stages": [
+    {
+     "id": "4a",
+     "moves": 6,
+     "ok": true
+    },
+    {
+     "id": "4b",
+     "moves": 6,
+     "ok": true
+    },
+    {
+     "id": "4c",
+     "moves": 5,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "lse-4",
+   "badEdges": 4,
+   "stages": [
+    {
+     "id": "4a",
+     "moves": 3,
+     "ok": true
+    },
+    {
+     "id": "4b",
+     "moves": 6,
+     "ok": true
+    },
+    {
+     "id": "4c",
+     "moves": 4,
+     "ok": true
+    }
+   ]
+  },
+  {
+   "id": "lse-6",
+   "badEdges": 6,
+   "stages": [
+    {
+     "id": "4a",
+     "moves": 10,
+     "ok": true
+    },
+    {
+     "id": "4b",
+     "moves": 6,
+     "ok": true
+    },
+    {
+     "id": "4c",
+     "moves": 5,
+     "ok": true
+    }
+   ]
+  }
+ ],
+ "failures": [],
+ "summary": {
+  "standardCases": 161,
+  "statesChecked": 19897,
+  "failures": 0
+ }
+}

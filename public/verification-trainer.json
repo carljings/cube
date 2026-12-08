@@ -1,0 +1,959 @@
+{
+ "generatedAt": "2026-10-27T06:58:18.146Z",
+ "tool": "tools/verify-trainer.mjs（cubing.js KPuzzle 转动数据 + 另写的 BFS / 双向搜索）",
+ "trainerSha256": "29e461316ac88bc8e11d2c4705fd1e51e0a9a33f82341fd8a1aa5ac2c2eb15aa",
+ "librarySha256": "e3963d2f4779fc3b5aafbff7354b963df395a26a2330f760ab0b412da07f8115",
+ "crossDistribution": {
+  "0": 1,
+  "1": 15,
+  "2": 158,
+  "3": 1394,
+  "4": 9809,
+  "5": 46381,
+  "6": 97254,
+  "7": 34966,
+  "8": 102
+ },
+ "cross": {
+  "l1": {
+   "puzzles": 60,
+   "ok": 60,
+   "byDistance": {
+    "1": 60
+   }
+  },
+  "l24": {
+   "puzzles": 240,
+   "ok": 240,
+   "byDistance": {
+    "2": 80,
+    "3": 80,
+    "4": 80
+   }
+  }
+ },
+ "random": {
+  "states": 3000,
+  "ok": 3000,
+  "byDistance": {
+   "2": 2,
+   "3": 22,
+   "4": 173,
+   "5": 760,
+   "6": 1530,
+   "7": 512,
+   "8": 1
+  }
+ },
+ "grade": {
+  "cases": 3600,
+  "ok": 3600
+ },
+ "xcross": {
+  "puzzles": 90,
+  "subsetsChecked": 1350,
+  "routes": 115,
+  "constructs": 90,
+  "constructIsOptimal": 59,
+  "evalCases": 540,
+  "items": [
+   {
+    "id": "X-1",
+    "k": 6,
+    "slots": [
+     "FR"
+    ],
+    "best": 5,
+    "ok": true
+   },
+   {
+    "id": "X-2",
+    "k": 6,
+    "slots": [
+     "FL"
+    ],
+    "best": 5,
+    "ok": true
+   },
+   {
+    "id": "X-3",
+    "k": 7,
+    "slots": [
+     "BR"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "X-4",
+    "k": 7,
+    "slots": [
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "X-5",
+    "k": 7,
+    "slots": [
+     "FR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-6",
+    "k": 6,
+    "slots": [
+     "FL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-7",
+    "k": 7,
+    "slots": [
+     "BR"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "X-8",
+    "k": 7,
+    "slots": [
+     "BL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-9",
+    "k": 6,
+    "slots": [
+     "FR"
+    ],
+    "best": 5,
+    "ok": true
+   },
+   {
+    "id": "X-10",
+    "k": 6,
+    "slots": [
+     "FL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-11",
+    "k": 6,
+    "slots": [
+     "BR"
+    ],
+    "best": 5,
+    "ok": true
+   },
+   {
+    "id": "X-12",
+    "k": 7,
+    "slots": [
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "X-13",
+    "k": 7,
+    "slots": [
+     "FR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-14",
+    "k": 6,
+    "slots": [
+     "FL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-15",
+    "k": 7,
+    "slots": [
+     "BR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-16",
+    "k": 6,
+    "slots": [
+     "BL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-17",
+    "k": 6,
+    "slots": [
+     "FR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-18",
+    "k": 6,
+    "slots": [
+     "FL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-19",
+    "k": 7,
+    "slots": [
+     "BR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-20",
+    "k": 6,
+    "slots": [
+     "BL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-21",
+    "k": 7,
+    "slots": [
+     "FR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-22",
+    "k": 6,
+    "slots": [
+     "FL"
+    ],
+    "best": 5,
+    "ok": true
+   },
+   {
+    "id": "X-23",
+    "k": 6,
+    "slots": [
+     "BR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-24",
+    "k": 6,
+    "slots": [
+     "BL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-25",
+    "k": 6,
+    "slots": [
+     "FR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-26",
+    "k": 7,
+    "slots": [
+     "FL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "X-27",
+    "k": 7,
+    "slots": [
+     "BR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-28",
+    "k": 6,
+    "slots": [
+     "BL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-29",
+    "k": 6,
+    "slots": [
+     "FR"
+    ],
+    "best": 5,
+    "ok": true
+   },
+   {
+    "id": "X-30",
+    "k": 6,
+    "slots": [
+     "FL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-31",
+    "k": 6,
+    "slots": [
+     "BR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-32",
+    "k": 6,
+    "slots": [
+     "BL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-33",
+    "k": 6,
+    "slots": [
+     "FR"
+    ],
+    "best": 5,
+    "ok": true
+   },
+   {
+    "id": "X-34",
+    "k": 6,
+    "slots": [
+     "FL"
+    ],
+    "best": 5,
+    "ok": true
+   },
+   {
+    "id": "X-35",
+    "k": 7,
+    "slots": [
+     "BR"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "X-36",
+    "k": 6,
+    "slots": [
+     "BL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-37",
+    "k": 6,
+    "slots": [
+     "FR"
+    ],
+    "best": 4,
+    "ok": true
+   },
+   {
+    "id": "X-38",
+    "k": 6,
+    "slots": [
+     "FL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "X-39",
+    "k": 6,
+    "slots": [
+     "BR"
+    ],
+    "best": 5,
+    "ok": true
+   },
+   {
+    "id": "X-40",
+    "k": 6,
+    "slots": [
+     "BL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "XX-1",
+    "k": 7,
+    "slots": [
+     "FR",
+     "FL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-2",
+    "k": 8,
+    "slots": [
+     "FR",
+     "BR"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XX-3",
+    "k": 8,
+    "slots": [
+     "FL",
+     "BR"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XX-4",
+    "k": 7,
+    "slots": [
+     "FR",
+     "BL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "XX-5",
+    "k": 8,
+    "slots": [
+     "FL",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-6",
+    "k": 8,
+    "slots": [
+     "BR",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-7",
+    "k": 8,
+    "slots": [
+     "FR",
+     "FL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XX-8",
+    "k": 8,
+    "slots": [
+     "FR",
+     "BR"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-9",
+    "k": 7,
+    "slots": [
+     "FL",
+     "BR"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-10",
+    "k": 7,
+    "slots": [
+     "FR",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-11",
+    "k": 7,
+    "slots": [
+     "FL",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-12",
+    "k": 8,
+    "slots": [
+     "BR",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XX-13",
+    "k": 8,
+    "slots": [
+     "FR",
+     "FL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XX-14",
+    "k": 7,
+    "slots": [
+     "FR",
+     "BR"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "XX-15",
+    "k": 7,
+    "slots": [
+     "FL",
+     "BR"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-16",
+    "k": 7,
+    "slots": [
+     "FR",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-17",
+    "k": 7,
+    "slots": [
+     "FL",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-18",
+    "k": 7,
+    "slots": [
+     "BR",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-19",
+    "k": 7,
+    "slots": [
+     "FR",
+     "FL"
+    ],
+    "best": 6,
+    "ok": true
+   },
+   {
+    "id": "XX-20",
+    "k": 8,
+    "slots": [
+     "FR",
+     "BR"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XX-21",
+    "k": 8,
+    "slots": [
+     "FL",
+     "BR"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XX-22",
+    "k": 7,
+    "slots": [
+     "FR",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-23",
+    "k": 7,
+    "slots": [
+     "FL",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-24",
+    "k": 8,
+    "slots": [
+     "BR",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XX-25",
+    "k": 7,
+    "slots": [
+     "FR",
+     "FL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-26",
+    "k": 7,
+    "slots": [
+     "FR",
+     "BR"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-27",
+    "k": 8,
+    "slots": [
+     "FL",
+     "BR"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-28",
+    "k": 8,
+    "slots": [
+     "FR",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XX-29",
+    "k": 8,
+    "slots": [
+     "FL",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XX-30",
+    "k": 8,
+    "slots": [
+     "BR",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-1",
+    "k": 9,
+    "slots": [
+     "FR",
+     "FL",
+     "BR"
+    ],
+    "best": 9,
+    "ok": true
+   },
+   {
+    "id": "XXX-2",
+    "k": 9,
+    "slots": [
+     "FR",
+     "FL",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-3",
+    "k": 8,
+    "slots": [
+     "FR",
+     "BR",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XXX-4",
+    "k": 9,
+    "slots": [
+     "FL",
+     "BR",
+     "BL"
+    ],
+    "best": 9,
+    "ok": true
+   },
+   {
+    "id": "XXX-5",
+    "k": 8,
+    "slots": [
+     "FR",
+     "FL",
+     "BR"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-6",
+    "k": 9,
+    "slots": [
+     "FR",
+     "FL",
+     "BL"
+    ],
+    "best": 9,
+    "ok": true
+   },
+   {
+    "id": "XXX-7",
+    "k": 8,
+    "slots": [
+     "FR",
+     "BR",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-8",
+    "k": 9,
+    "slots": [
+     "FL",
+     "BR",
+     "BL"
+    ],
+    "best": 9,
+    "ok": true
+   },
+   {
+    "id": "XXX-9",
+    "k": 9,
+    "slots": [
+     "FR",
+     "FL",
+     "BR"
+    ],
+    "best": 9,
+    "ok": true
+   },
+   {
+    "id": "XXX-10",
+    "k": 9,
+    "slots": [
+     "FR",
+     "FL",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-11",
+    "k": 8,
+    "slots": [
+     "FR",
+     "BR",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-12",
+    "k": 9,
+    "slots": [
+     "FL",
+     "BR",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-13",
+    "k": 8,
+    "slots": [
+     "FR",
+     "FL",
+     "BR"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-14",
+    "k": 8,
+    "slots": [
+     "FR",
+     "FL",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XXX-15",
+    "k": 9,
+    "slots": [
+     "FR",
+     "BR",
+     "BL"
+    ],
+    "best": 9,
+    "ok": true
+   },
+   {
+    "id": "XXX-16",
+    "k": 9,
+    "slots": [
+     "FL",
+     "BR",
+     "BL"
+    ],
+    "best": 9,
+    "ok": true
+   },
+   {
+    "id": "XXX-17",
+    "k": 8,
+    "slots": [
+     "FR",
+     "FL",
+     "BR"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-18",
+    "k": 8,
+    "slots": [
+     "FR",
+     "FL",
+     "BL"
+    ],
+    "best": 7,
+    "ok": true
+   },
+   {
+    "id": "XXX-19",
+    "k": 8,
+    "slots": [
+     "FR",
+     "BR",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   },
+   {
+    "id": "XXX-20",
+    "k": 8,
+    "slots": [
+     "FL",
+     "BR",
+     "BL"
+    ],
+    "best": 8,
+    "ok": true
+   }
+  ],
+  "ok": 90
+ },
+ "pair": {
+  "questions": 601,
+  "ok": 601,
+  "skipped": 999,
+  "followUps": 599,
+  "followUpsOk": 599
+ },
+ "f2lSlotMap": {
+  "checks": 164,
+  "ok": 164
+ },
+ "failures": [],
+ "summary": {
+  "failures": 0,
+  "seconds": 18
+ }
+}
