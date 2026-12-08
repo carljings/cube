@@ -560,3 +560,79 @@ html[data-theme="light"] ::selection { color: var(--text); background: color-mix
   .theme-toggle { width: 38px; padding: 0; }
   .theme-label { display: none; }
 }
+
+/* GitHub 开源地址与 Star / 关注引导 */
+.oss-top-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 11px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: var(--panel-2);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: border-color 0.15s, color 0.15s, background 0.15s;
+}
+.oss-top-link svg { width: 13px; height: 13px; flex-shrink: 0; color: var(--accent); }
+.oss-top-link:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+
+.oss-section { padding-bottom: 0; }
+.oss-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px 24px;
+  flex-wrap: wrap;
+  padding: 24px 26px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line-2);
+  background: var(--panel);
+}
+.oss-card-body { flex: 1 1 340px; min-width: 0; }
+.oss-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  background: var(--panel-2);
+  color: var(--accent);
+  font: 600 11px/1.5 var(--font-mono);
+}
+.oss-badge svg { width: 12px; height: 12px; flex-shrink: 0; }
+.oss-card h2 { margin: 10px 0 6px; font-size: 19px; color: var(--text); line-height: 1.35; }
+.oss-card p { margin: 0 0 8px; font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+.oss-card strong { color: var(--text); }
+.oss-url { font: 500 12.5px/1.5 var(--font-mono); color: var(--accent); overflow-wrap: anywhere; }
+.oss-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; flex-shrink: 0; }
+.oss-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-size: 13.5px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: transform 0.15s, opacity 0.15s, border-color 0.15s, color 0.15s;
+}
+.oss-btn svg { width: 14px; height: 14px; flex-shrink: 0; }
+.oss-btn-star { background: var(--accent); color: var(--accent-ink); border: 1px solid transparent; }
+.oss-btn-star:hover { opacity: 0.92; transform: translateY(-1px); text-decoration: none; }
+.oss-btn-follow { background: var(--panel-2); color: var(--text); border: 1px solid var(--line-2); }
+.oss-btn-follow svg { color: #ff6b8b; }
+.oss-btn-follow:hover { border-color: #ff6b8b; color: #ff6b8b; transform: translateY(-1px); text-decoration: none; }
+@media (max-width: 860px) {
+  .oss-top-link span { display: none; }
+  .oss-top-link { padding: 6px 8px; }
+  .oss-card { padding: 18px; }
+  .oss-actions { width: 100%; }
+  .oss-btn { flex: 1 1 auto; }
+}
